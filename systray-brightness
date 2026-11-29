@@ -1,0 +1,4 @@
+#!/bin/bash -x
+#PP4MNK
+sleep 1
+exec /root/my-applications/bin/ScreenControl.sh
